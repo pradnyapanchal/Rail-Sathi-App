@@ -9,7 +9,7 @@ const Login = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    navigate("/journey");
+    navigate("/features");
     // navigate("/layout");
   };
 
@@ -20,7 +20,7 @@ const Login = () => {
           <button
             className="font-bold bg-orange-700 flex gap-2 sm:flex-row sm:gap-2.5 overflow-hidden items-center w-fit px-3 py-1.5 text-white  rounded-lg
           hover:bg-orange-600 transition shadow-md
-          text-xs sm:text-sm md:text-base"
+          text-xs sm:text-sm md:text-base cursor-pointer"
             onClick={() => {
               navigate(-1);
             }}
@@ -48,6 +48,20 @@ const Login = () => {
            bg-orange-200 flex-col gap-6  border-2 border-orange-400 
 shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm"
           >
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2">
+              <label className="text-xs sm:text-sm md:text-base whitespace-nowrap">
+                User ID :{" "}
+              </label>
+              <input
+                type="text"
+                className="w-full border text-sm border-orange-400 bg-white  rounded-lg py-2 px-4 focus:outline-none focus:ring-2 focus:ring-orange-400  cursor-pointer"
+                placeholder="Enter your username"
+                name=""
+                id=""
+                required
+              />
+            </div>
+
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 ">
               <label className="text-xs sm:text-sm md:text-base  ">
                 Password:
@@ -86,7 +100,7 @@ shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm"
 
             <button
               type="submit"
-            //   onClick={()=>navigate("/journey")}
+              //   onClick={()=>navigate("/journey")}
               //   disabled={loading}
               className={`bg-orange-600 text-white text-sm
 hover:bg-orange-700 cursor-pointer

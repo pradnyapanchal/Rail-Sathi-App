@@ -79,7 +79,7 @@
 //   const [active, setActive] = useState(null);
 
 //   const menuItems = [
-//     { name: "Journey Ticket", icon: <IoTrain size={22} /> },
+//     { name: "Journey Ticket", icon: <IoTrain size={20} /> },
 //     { name: "Quick Booking", icon: <LuNotebookTabs size={22} /> },
 //     { name: "Platform Ticket", icon: <IoTrain size={22} /> },
 //     { name: "Season Ticket", icon: <ImTicket size={22} /> },
@@ -146,10 +146,26 @@ import { LuNotebookTabs } from "react-icons/lu";
 
 const FeatureMenu = () => {
   const menuItems = [
-    { name: "Journey Ticket", icon: <IoTrain size={22} />, path: "/journey" },
-    { name: "Quick Booking", icon: <LuNotebookTabs size={22} />, path: "/qr" },
-    { name: "Platform Ticket", icon: <IoTrain size={22} />, path: "/platform" },
-    { name: "Season Ticket", icon: <ImTicket size={22} />, path: "/season" },
+    {
+      name: "Journey Ticket",
+      icon: <IoTrain size={20} />,
+      path: "/features/journey",
+    },
+    {
+      name: "Quick Booking",
+      icon: <LuNotebookTabs size={20} />,
+      path: "/features/qr",
+    },
+    {
+      name: "Platform Ticket",
+      icon: <IoTrain size={20} />,
+      path: "/features/platform",
+    },
+    {
+      name: "Season Ticket",
+      icon: <ImTicket size={20} />,
+      path: "/features/season",
+    },
   ];
 
   return (
@@ -161,11 +177,12 @@ const FeatureMenu = () => {
             to={item.path}
             className="flex flex-col items-center flex-1 cursor-pointer"
           >
-            <div className="w-12 h-12 rounded-full flex items-center justify-center bg-orange-100 text-orange-600">
+            <div className="w-10 h-10 rounded-full flex items-center justify-center bg-orange-100 text-orange-600 transition-all duration-300 hover:bg-orange-500 hover:text-white group-hover:scale-105">
               {item.icon}
             </div>
-
-            <p className="mt-2  text-gray-600 ">{item.name}</p>
+            <p className="mt-2 text-xs text-gray-600 text-center">
+              {item.name}
+            </p>
           </Link>
         ))}
       </div>
@@ -174,8 +191,6 @@ const FeatureMenu = () => {
 };
 
 export default FeatureMenu;
-
-
 
 // useState navigation
 // +

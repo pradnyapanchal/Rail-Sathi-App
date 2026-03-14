@@ -12,7 +12,7 @@ const Registration = () => {
         <button
           className="font-bold bg-orange-700 flex gap-2 sm:flex-row sm:gap-2.5 overflow-hidden items-center w-fit px-3 py-1.5 text-white  rounded-lg
              hover:bg-orange-600 transition shadow-md
-             text-xs sm:text-sm md:text-base"
+             text-xs sm:text-sm md:text-base cursor-pointer"
           onClick={() => {
             navigate(-1);
           }}
@@ -25,20 +25,20 @@ const Registration = () => {
         </button>
       </div>
 
-      <div className="flex flex-col  items-center gap-5   ">
-        <h1 className="text-lg sm:text-2xl md:text-2xl font-bold text-orange-700 text-center mt-10  ">
+      <div className="flex flex-col  items-center gap-3 sm:gap-5   ">
+        <h1 className="text-lg sm:text-2xl md:text-2xl font-bold text-orange-700 text-center mt-5 ">
           {" "}
           🚆 Rail-Sathi Sign-up
         </h1>{" "}
-        <p className="text-orange-900/80 text-center text-sm sm:text-lg md:text-xl font-medium  mt-3">
+        <p className="text-orange-900/80 text-center text-sm sm:text-lg md:text-xl font-medium ">
           Kindly submit your details through the form .
         </p>
         <form
           // onSubmit={handleSubmit}
           className="w-full max-w-lg   transition duration-300
             hover:-translate-y-0.5 flex hover:shadow-2xl
-           bg-orange-200 flex-col gap-6  border-2 border-orange-400 
-shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm"
+           bg-orange-200 flex-col gap-3 sm:gap-5  border-2 border-orange-400 
+shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm "
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 ">
             <label className="text-xs sm:text-sm md:text-base w-1/6 ">
@@ -53,7 +53,7 @@ shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm"
             />
           </div>
 
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 ">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2  ">
             <label className="text-xs sm:text-sm md:text-base w-1/6">
               Contact:
             </label>
@@ -73,6 +73,18 @@ shadow-xl shadow-orange-300 p-8 rounded-4xl px-10 backdrop-blur-sm"
               type="email"
               name="name"
               placeholder="Example@gmail.com"
+              className="w-full border text-sm border-orange-400 bg-white  rounded-lg py-2 px-4 focus:outline-none focus:ring-2 focus:ring-orange-400 cursor-pointer"
+              required
+            />
+          </div>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 ">
+            <label className="text-xs sm:text-sm md:text-base w-1/6 ">
+              User ID:
+            </label>
+            <input
+              type="text"
+              name="name"
+              placeholder="Enter your username"
               className="w-full border text-sm border-orange-400 bg-white  rounded-lg py-2 px-4 focus:outline-none focus:ring-2 focus:ring-orange-400 cursor-pointer"
               required
             />

@@ -1,82 +1,69 @@
 import React, { useState } from "react";
 
 const BookTicket = () => {
-  console.log("rendered BookTicket");
+  // console.log("rendered BookTicket");
 
-  const [selected, setSelected] = useState("paperless");
+  const [selected, setSelected] = useState("");
 
   return (
-    <div className="bg-red-500 min-h-screen text-white p-4 flex flex-col items-center">
-      {/* Header */}
-      <div className="bg-blue-900 w-full py-4 text-center text-lg font-semibold rounded">
-        Normal Booking
-      </div>
-
-      {/* Ticket Options */}
-      <div className="flex flex-col md:flex-row justify-center items-start md:items-stretch gap-4 mt-6 w-full max-w-4xl">
-        {/* Option Buttons */}
-        <div className="flex flex-col gap-4 flex-1">
-          <label
-            className={`cursor-pointer rounded-lg p-4 text-center transition-all duration-300 ${
-              selected === "paperless" ? "bg-green-700" : "bg-green-900"
+    <div className="w-full px-5 pt-2 flex flex-col items-center">
+      {" "}
+      <h3 className="text-xl font-semibold text-center text-orange-700 mb-3">
+        Normal Ticket Booking
+      </h3>
+      <div className="grid md:grid-cols-2 gap-4 text-gray-600">
+        <label
+          className={`cursor-pointer border rounded-xl p-6 flex flex-col gap-4 transition-all
+            ${
+              selected === "paperless" ?
+                "border-orange-500 bg-orange-100"
+              : "border-gray-400 bg-blue-50"
             }`}
-          >
+        >
+          <div className="flex items-center justify-between">
+            <h3 className="font-semibold text-sm">Book & Ticket (Paperless)</h3>
+
             <input
               type="radio"
-              name="bookTicket"
-              value="paperless"
-              className="mr-2"
-              checked={selected === "paperless"}
+              name="ticketType"
               onChange={() => setSelected("paperless")}
             />
-            Book & Ticket (Paperless)
-          </label>
+          </div>
 
-          <label
-            className={`cursor-pointer rounded-lg p-4 text-center transition-all duration-300 ${
-              selected === "paper" ? "bg-green-700" : "bg-blue-100"
+          <p className="text-xs text-gray-600">
+            You will receive your ticket digitally . No printing required.
+            Simply show the ticket on your Rail-Sathi app during travel.
+          </p>
+        </label>
+
+        <label
+          className={`cursor-pointer border  rounded-xl p-6 flex flex-col  transition-all
+            ${
+              selected === "paper" ?
+                "border-orange-500 bg-orange-100"
+              : "border-gray-400 bg-blue-50"
             }`}
-          >
+        >
+          <div className="flex items-center justify-between">
+            <h3 className="font-semibold text-sm">Book & Ticket (Paper)</h3>
+
             <input
               type="radio"
-              name="bookTicket"
-              value="paper"
-              className="mr-2"
-              checked={selected === "paper"}
+              name="ticketType"
+              // checked={selected === "paper"}
               onChange={() => setSelected("paper")}
             />
-            Book & Ticket (Paper)
-          </label>
-        </div>
+          </div>
 
-        {/* Descriptions */}
-        <div className="flex flex-col gap-4 flex-1">
-          <div
-            className={`p-4 rounded-lg transition-all duration-300 ${
-              selected === "paperless" ?
-                "bg-yellow-300 text-black"
-              : "bg-yellow-100 text-gray-700"
-            }`}
-          >
-            Description for paperless ticket: You will receive an e-ticket via
-            email or SMS. No printing required.
-          </div>
-          <div
-            className={`p-4 rounded-lg transition-all duration-300 ${
-              selected === "paper" ?
-                "bg-yellow-300 text-black"
-              : "bg-white text-gray-700"
-            }`}
-          >
-            Description for paper ticket: A physical ticket will be issued. Pick
-            it up at the counter before travel.
-          </div>
-        </div>
+          <p className="text-xs text-gray-600">
+            A physical ticket will be issued for your journey. Please collect
+            the ticket from the station counter before boarding the train.
+          </p>
+        </label>
       </div>
-
-      {/* Action Button */}
-      <div className="mt-6 w-full max-w-4xl flex justify-center">
-        <button className="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-6 py-2 rounded shadow-md transition duration-300">
+      {/* Proceed Button */}
+      <div className="flex justify-center mt-2 sm:mt-4">
+        <button className="bg-orange-600 hover:bg-orange-700 text-white px-5 py-1 rounded-lg font-semibold shadow-md transition">
           Proceed
         </button>
       </div>

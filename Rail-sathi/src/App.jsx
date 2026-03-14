@@ -21,15 +21,15 @@ const App = () => {
       <Route path="/login" element={<Login />} />
       <Route path="/Registration" element={<Registration />} />
 
-      <Route element={<Layout />}>
-        <Route path="/journey" element={<JourneyTicketFeature />}>
-          <Route path="book-ticket" element={<BookTicket />} />
-          <Route path="history" element={<BookingHistory />} />
-          <Route path="cancel-ticket" element={<CancelTicket />} />
-          <Route path="my-bookings" element={<ShowTicket />} />
+      <Route path="features" element={<Layout />}>
+        <Route path="journey" element={<JourneyTicketFeature />}>
+          <Route path="journey/book-ticket" element={<BookTicket />} />
+          <Route path="journey/history" element={<BookingHistory />} />
+          <Route path="journey/cancel-ticket" element={<CancelTicket />} />
+          <Route path="journey/my-bookings" element={<ShowTicket />} />
         </Route>
 
-        <Route path="/qr" element={<QuickBooking />} />
+        <Route path="qr" element={<QuickBooking />} />
       </Route>
     </Routes>
   );
@@ -37,15 +37,16 @@ const App = () => {
 
 export default App;
 
-{
-  /* <Route element={<Layout />}>
-  <Route path="/journey" element={<JourneyTicketFeature />}>
-    <Route path="book-ticket" element={<BookTicket />} />
-    <Route path="cancel-ticket" element={<CancelTicket />} />
-    <Route path="history" element={<ShowTicket />} />
-    <Route path="my-bookings" element={<BookingHistory />} />
-  </Route>
-
-  <Route path="/qr" element={<QuickBooking />} />
-</Route>; */
-}
+// Login
+//   ↓
+// /features
+//   ↓
+// FeatureMenu
+//   ↓
+// Journey Ticket
+//   ↓
+// /features/journey
+//   ↓
+// Book Ticket
+//   ↓
+// /features/journey/book-ticket
