@@ -16,7 +16,7 @@ const Login = () => {
   return (
     <div className="bg-red-600">
       <div className="min-h-screen w-full bg-[radial-gradient(circle,var(--color-orange-200),var(--color-orange-100),var(--color-orange-400))]  m-0 p-5   ">
-        <div className="">
+        <div className="max-w-7xl mx-auto w-full p-4">
           <button
             className="font-bold bg-orange-700 flex gap-2 sm:flex-row sm:gap-2.5 overflow-hidden items-center w-fit px-3 py-1.5 text-white  rounded-lg
           hover:bg-orange-600 transition shadow-md
@@ -36,7 +36,7 @@ const Login = () => {
         <div className="flex flex-col  items-center gap-6   ">
           <h1 className="text-lg sm:text-2xl md:text-2xl font-bold text-orange-700 text-center mt-15  ">
             {" "}
-            🚆 Rail-Sathi Sign-in
+            🚆 Sign-in
           </h1>{" "}
           <p className="text-orange-900/80 text-center text-sm sm:text-lg md:text-xl  font-medium mt-10">
             Kindly submit your details through the form .

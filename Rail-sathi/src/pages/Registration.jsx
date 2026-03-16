@@ -7,8 +7,8 @@ const Registration = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen w-full bg-[radial-gradient(circle,var(--color-orange-200),var(--color-orange-100),var(--color-orange-400))]  m-0 p-4   ">
-      <div className="">
+    <div className="min-h-screen  mx-auto w-full bg-[radial-gradient(circle,var(--color-orange-200),var(--color-orange-100),var(--color-orange-400))]  m-0 p-4   ">
+      <div className="max-w-7xl mx-auto w-full p-4">
         <button
           className="font-bold bg-orange-700 flex gap-2 sm:flex-row sm:gap-2.5 overflow-hidden items-center w-fit px-3 py-1.5 text-white  rounded-lg
              hover:bg-orange-600 transition shadow-md
@@ -28,7 +28,7 @@ const Registration = () => {
       <div className="flex flex-col  items-center gap-3 sm:gap-5   ">
         <h1 className="text-lg sm:text-2xl md:text-2xl font-bold text-orange-700 text-center mt-5 ">
           {" "}
-          🚆 Rail-Sathi Sign-up
+          🚆 Sign-up
         </h1>{" "}
         <p className="text-orange-900/80 text-center text-sm sm:text-lg md:text-xl font-medium ">
           Kindly submit your details through the form .
